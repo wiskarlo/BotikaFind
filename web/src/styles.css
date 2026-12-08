@@ -1,0 +1,20 @@
+:root{--g:#1E3B2F;--sage:#7F8C6A;--tan:#C8B48A;--cream:#F5F0E6;--ok:#2E7D32;--warn:#D97706;--err:#DC2626;--tx:#18221D;--tx2:#525E57}
+*{box-sizing:border-box}body{margin:0;font:14px Inter,system-ui,sans-serif;color:var(--tx);background:#e9e4d6}
+h1,h2,h3,.logo{font-family:'DM Sans',sans-serif;margin:0}.logo{font-size:22px;color:var(--sage)}.logo b{color:#DDA460}
+button{font:inherit;cursor:pointer;border:0;border-radius:10px;padding:9px 14px;font-weight:600}
+input{width:100%;padding:11px;border-radius:10px;border:1.5px solid var(--sage);margin-bottom:10px;font:inherit}
+label{display:block;font-weight:600;margin-bottom:4px}
+.web{max-width:1040px;margin:16px auto;background:var(--cream);border-radius:14px;overflow:hidden;min-height:560px}
+header{background:var(--g);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;color:var(--cream)}
+nav{background:var(--g);display:flex}nav button{background:none;color:var(--cream);opacity:.7;border-radius:0;padding:12px 20px}
+nav .on{opacity:1;border-bottom:3px solid var(--tan)}main{padding:20px}
+.primary{background:var(--g);color:var(--cream)}.card{background:#fff;border:1.5px solid var(--g);border-radius:12px;padding:12px;margin-bottom:10px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}.mut{color:var(--tx2);font-size:12px}
+.pill{padding:2px 9px;border-radius:99px;font-size:12px;font-weight:600;color:#fff}
+.In,.Accepted{background:var(--ok)}.Low,.Unsure{background:var(--warn)}.Out,.Rejected{background:var(--err)}.Pending{background:var(--sage)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:760px){.split{grid-template-columns:1fr}}
+.photo{height:260px;background:#e7e1d0;border:2px dashed var(--g);border-radius:10px;display:grid;place-items:center;color:var(--tx2)}
+.bar{height:16px;background:var(--sage);border-radius:4px}table{width:100%;border-collapse:collapse}td,th{padding:9px 8px;border-bottom:1px solid #d9d2bd;text-align:left}
+.login{display:flex;flex-wrap:wrap;max-width:900px;margin:40px auto;border-radius:14px;overflow:hidden;background:var(--cream)}
+.login>*{flex:1 1 320px;padding:36px}.login .side{background:var(--g);color:var(--cream);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.err{color:var(--err);min-height:18px;margin-bottom:8px}
