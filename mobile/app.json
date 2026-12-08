@@ -1,0 +1,3 @@
+{"expo":{"name":"BotikaFind","slug":"botikafind","version":"0.1.0","orientation":"portrait","userInterfaceStyle":"light",
+"android":{"package":"ph.botikafind.app","permissions":["CAMERA"]},"ios":{"bundleIdentifier":"ph.botikafind.app"},
+"plugins":[["expo-image-picker",{"cameraPermission":"BotikaFind needs the camera to scan your prescription."}]]}}
