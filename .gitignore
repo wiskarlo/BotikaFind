@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables & API keys
+.env
+.env.local
+.env.*.local
+
+# Expo local cache
+.expo/
+dist/
+web-build/
+
+# SQLite local database & temporary WAL/SHM files
+server/*.db
+server/*.db-shm
+server/*.db-wal
