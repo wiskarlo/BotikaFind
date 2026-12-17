@@ -1,4 +1,4 @@
-# BotikaFind
+# BotikaFind: A Pharmacist-Verified Prescription OCR & Generic Medicine Finder Web and Mobile Application
 
 > *Gamot na abot-kaya, sigurado sa botika.*
 
