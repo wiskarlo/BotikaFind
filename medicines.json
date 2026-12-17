@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "TGP",
+    "stock": "In",
+    "price": 6.5,
+    "tags": [],
+    "isGeneric": true,
+    "generic": "Amoxicillin 500mg"
+  },
+  {
+    "id": 2,
+    "name": "Amlodipine 5mg",
+    "stock": "Low",
+    "price": 4.2,
+    "tags": [],
+    "isGeneric": true
+  },
+  {
+    "id": 3,
+    "name": "Biogesic",
+    "stock": "In",
+    "price": 1.5,
+    "generic": "Paracetamol 500mg",
+    "tags": [],
+    "isGeneric": true
+  },
+  {
+    "id": 4,
+    "name": "Losartan 50mg",
+    "stock": "Low",
+    "price": 5.75
+  }
+]
